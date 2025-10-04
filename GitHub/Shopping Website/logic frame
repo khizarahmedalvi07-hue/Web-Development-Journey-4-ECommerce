@@ -1,0 +1,12 @@
+1) User Adds A Product to the cart
+  That Product has an id 
+  i use that id ${i} and then i use a addToCart(i) Function 
+2) The addToCart Function will add the name of that varibale into an array called "User Cart" using push
+  the data will immedaitely be stored to local sotrage and using localstorage.setItem("User Cart,JSON.stringify(userCart))
+  The functon will then show the products added using renderCart();
+3) the renderCart( ) fuction will parse "User Cart" and then it will run through the array to print all the items inside of it
+
+4) At The start the page will loo thoguk localstorage ("User Cart) and if it finds it then it will call renderCart()
+  otherwise it wont do anything 
+
+
